@@ -13,14 +13,14 @@ Questions sur la marque : brand@spomky-labs.com, ou une issue sur github.com/Spo
 La charte (Charte Graphique.pdf), sa version texte (Charte Graphique.md) et l'index pour les agents (llms.txt) sont absents de ce dépôt : ils portent l'adresse, le téléphone et le SIRET, et restent dans le kit privé.
 
 1-Source files/
-- SVG/ : fichiers vectoriels maîtres pour l'écran (sRGB), texte vectorisé. Sous-dossier Marques de projet : les neuf marques de projet (WebAuthn Framework, COSE, JWT Framework, OTPHP, CBOR PHP, PKI Framework, Access Control Framework, PWA Bundle, Web Push Framework) en couleur, inversé, mono anthracite, mono calcaire, noir et blanc.
+- SVG/ : fichiers vectoriels maîtres pour l'écran (sRGB), texte vectorisé. Sous-dossier Marques de projet : les onze marques de projet (WebAuthn Framework, COSE, JWT Framework, OTPHP, CBOR PHP, PKI Framework, Access Control Framework, PWA Bundle, Web Push Framework, AES Key Wrap, DBSC Bundle) en couleur, inversé, mono anthracite, mono calcaire, noir et blanc.
 - PDF (CMJN)/ : PDF vectoriels 100 % CMJN (FOGRA39) pour l'imprimeur, marques de projet comprises (couleur, inversé, noir).
 - EPS (CMJN)/ : les mêmes en EPS.
 
 2-Images/
 - PNG (Transparency)/ : toutes les déclinaisons à fond transparent, en S 400, M 800, L 1600 et XL 3200 px de large, marques de projet comprises.
 - JPG/ : logotype, signature et monogramme sur leur fond, avec la zone de protection.
-- Avatar/ : 400, 500 et 1000 px. slabs-avatar sert pour l'organisation GitHub Spomky-Labs, Packagist et les réseaux ; slabs-avatar-web-auth et slabs-avatar-web-token pour les organisations GitHub web-auth et web-token (le monogramme et le nom de l'organisation) ; slabs-avatar-<projet> pour chacun des neuf projets, sur le même modèle avec la forme courte du nom (WebAuthn, COSE, JWT, OTPHP, CBOR PHP, PKI, ACF, PWA, Web Push). Les dépôts n'ont pas d'avatar propre : GitHub affiche celui de leur organisation.
+- Avatar/ : 400, 500 et 1000 px. slabs-avatar sert pour l'organisation GitHub Spomky-Labs, Packagist et les réseaux ; slabs-avatar-web-auth et slabs-avatar-web-token pour les organisations GitHub web-auth et web-token (le monogramme et le nom de l'organisation) ; slabs-avatar-<projet> pour neuf des onze projets, sur le même modèle avec la forme courte du nom (WebAuthn, COSE, JWT, OTPHP, CBOR PHP, PKI, ACF, PWA, Web Push) ; AES Key Wrap et DBSC Bundle n'en ont pas encore. Les dépôts n'ont pas d'avatar propre : GitHub affiche celui de leur organisation.
 - Favicon/ : favicon.svg, favicon.ico, PNG 16, 32, 48, apple-touch-icon 180 px, icônes 192 et 512 px.
 
 3-Supports/

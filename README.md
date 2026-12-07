@@ -25,6 +25,8 @@ Ready for a README, in light and dark. Each mark is served from this repository.
 | Access Control Framework | `4-Web/svg/marques-de-projet/marque-access-control-framework-*.svg` |
 | PWA Bundle | `4-Web/svg/marques-de-projet/marque-pwa-bundle-*.svg` |
 | Web Push Framework | `4-Web/svg/marques-de-projet/marque-web-push-framework-*.svg` |
+| AES Key Wrap | `4-Web/svg/marques-de-projet/marque-aes-key-wrap-*.svg` |
+| DBSC Bundle | `4-Web/svg/marques-de-projet/marque-dbsc-bundle-*.svg` |
 
 Four variants each: `couleur` for light backgrounds, `inverse` for dark ones (it keeps the orange
 cursor), `mono-anthracite` and `mono-calcaire` for single colour work.
@@ -42,7 +44,8 @@ To put one at the top of a README, pair the two variants so it follows the reade
 
 Set `width` and `height` from the mark's own ratio so it does not stretch. At a height of 48 px:
 WebAuthn Framework 418, COSE 141, JWT Framework 316, OTPHP 162, CBOR PHP 217, PKI Framework 296,
-Access Control Framework 489, PWA Bundle 251, Web Push Framework 407.
+Access Control Framework 489, PWA Bundle 251, Web Push Framework 407, AES Key Wrap 279,
+DBSC Bundle 265.
 
 ## On a website
 
